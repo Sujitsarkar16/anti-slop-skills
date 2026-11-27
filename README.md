@@ -2,6 +2,8 @@
 
 Four Agent Skills for reviewing and refactoring **Rust, Node.js, TypeScript, and Python**. Find duplicate implementations, trace the callers that still depend on them, and verify that a refactor leaves one working implementation.
 
+[Browse the collection on Skills.sh](https://skills.sh/sujitsarkar16/anti-slop-skills)
+
 ## Try one in your project
 
 Run this from the root of the project you want to review. This example installs the TypeScript skill for Codex.
@@ -56,7 +58,7 @@ npx skills add Sujitsarkar16/anti-slop-skills --skill "*" --agent claude-code --
 2. For each skill you want, copy the entire skill folder into the manual project folder above. Keep its `SKILL.md`, `references/`, and `LICENSE` together. For example, Codex should see `.agents/skills/typescript-anti-slop/SKILL.md` in your project.
 3. Start a new agent session from the project if the skill does not appear. You can ask for the skill by name in your prompt.
 
-For another agent that supports the [Agent Skills format](https://agentskills.io/specification), use its documented skills directory.
+For another compatible agent, use its documented skills directory. [Agent Skills format](https://agentskills.io/specification)
 
 ## Refactor example
 
@@ -66,7 +68,7 @@ For another agent that supports the [Agent Skills format](https://agentskills.io
 
 `tools/replacement_guard.py` checks a JSON ledger for superseded files, missing replacements, and stale literal references. It is read-only. Check dynamic imports, runtime registrations, and external consumers separately.
 
-From a clone of this repository, copy [the example ledger](examples/replacement-ledger.json) and edit it for your project. Run the checker with Python 3.9 or newer (`python3` on systems that use that command).
+From a clone of this repository, copy the example ledger and edit it for your project. Run the checker with Python 3.9 or newer (`python3` on systems that use that command). [Example ledger](examples/replacement-ledger.json)
 
 ```sh
 python tools/replacement_guard.py --repo "path/to/your/project" --ledger "path/to/your/ledger.json"

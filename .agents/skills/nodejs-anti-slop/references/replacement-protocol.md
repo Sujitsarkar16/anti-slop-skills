@@ -25,7 +25,7 @@
 
 ## Required file replacement ledger
 
-Record the replacement plan in your working notes before changing code. You can include it in the final report. For a larger migration, you can check a temporary JSON ledger with `tools/replacement_guard.py`, an optional tool in the [source repository](https://github.com/Sujitsarkar16/anti-slop-skills).
+Record the replacement plan in your working notes before changing code. Include it in the final report when it helps explain what changed.
 
 | Responsibility | Current authoritative path | Action | New authoritative path | References/registrations to migrate | Deletion verdict |
 |---|---|---|---|---|---|
