@@ -1,0 +1,20 @@
+{
+  "replacements": [
+    {
+      "action": "replace",
+      "old": "src/services/payments-old.ts",
+      "new": "src/services/payments.ts",
+      "reference_markers": [
+        "payments-old",
+        "OldPaymentService"
+      ],
+      "scan_extensions": [
+        ".ts",
+        ".tsx",
+        ".js",
+        ".json"
+      ]
+    }
+  ],
+  "notes": "Example only; replace paths with real files. The validator does not delete anything."
+}
